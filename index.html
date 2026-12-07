@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#04101A">
+<title>Developer Ol · Gizlilik / Privacy</title>
+<style>html,body{margin:0}[hidden]{display:none!important}body{box-sizing:border-box}</style>
+</head>
+<body>
+<style>
+/* Layout: single reading column, receipt-like header card, TR then EN. */
+:root{
+  --bg:#F6F2EA; --surface:#FFFCF6; --ink:#25221D; --muted:#6F685D; --line:#E4DCCE;
+  --accent:#145A63; --accent-soft:#DDF1EF; --paper:#FFFEF8; --paper-ink:#2A2721; --ok:#2F6E46;
+  --f-display:"Bricolage Grotesque","Avenir Next",system-ui,sans-serif;
+  --f-body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#1A1815;--surface:#24211C;--ink:#F1ECE2;--muted:#A79F91;--line:#3A352D;--accent:#7F95FF;--accent-soft:#272D4D;--paper:#ECE5D6;--paper-ink:#25221C;--ok:#2F6E46;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1A1815;--surface:#24211C;--ink:#F1ECE2;--muted:#A79F91;--line:#3A352D;--accent:#7F95FF;--accent-soft:#272D4D;--paper:#ECE5D6;--paper-ink:#25221C;--ok:#2F6E46;color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--f-body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:calc(20px + var(--safe-top,env(safe-area-inset-top,0px))) 48px}
+main{max-width:680px;margin:0 auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px}
+.back{font:600 15px var(--f-body);color:var(--accent);background:none;border:0;padding:8px 0;cursor:pointer}
+.lang{display:flex;gap:6px}
+.lang a{font:600 13px var(--f-mono);color:var(--muted);text-decoration:none;padding:6px 10px;border-radius:999px;border:1.5px solid var(--line)}
+.lang a:hover,.lang a:focus-visible{border-color:var(--accent);color:var(--accent)}
+.receipt{background:var(--paper);color:var(--paper-ink);font-family:var(--f-mono);font-size:13.5px;padding:20px 20px 18px;position:relative;margin-bottom:32px;filter:drop-shadow(0 4px 8px rgba(50,35,10,.1))}
+.receipt::after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:8px;background:conic-gradient(from -45deg at bottom,transparent 90deg,var(--paper) 0) 0 0/14px 100%}
+.receipt .b{font-weight:700;letter-spacing:.16em;text-align:center}
+.receipt hr{border:0;border-top:1.5px dashed #CFC7B8;margin:12px 0}
+.receipt .row{display:flex;justify-content:space-between;gap:12px}
+.receipt .row b{color:var(--ok)}
+h1{font:800 clamp(28px,6vw,36px)/1.1 var(--f-display);letter-spacing:-.01em;margin:0 0 6px;text-wrap:balance}
+h2{font:700 20px/1.25 var(--f-display);margin:30px 0 8px;text-wrap:balance}
+.meta{color:var(--muted);font-size:14px;margin:0 0 20px}
+p,li{max-width:65ch}
+ul{padding-left:20px}
+li{margin:4px 0}
+.lead{font-size:18px}
+.note{background:var(--accent-soft);border-radius:14px;padding:14px 16px;font-size:15px}
+.ph{background:var(--accent-soft);border-radius:4px;padding:0 4px;font-family:var(--f-mono);font-size:.9em}
+section+section{margin-top:56px;padding-top:32px;border-top:1px solid var(--line)}
+a{color:var(--accent)}
+</style>
+<main>
+  <div class="top">
+    <span></span>
+    <nav class="lang" aria-label="Dil / Language"><a href="#tr">Türkçe</a><a href="#en">English</a></nav>
+  </div>
+  <div class="receipt" aria-label="Özet"><div class="b">DEVELOPER OL · VERİ FİŞİ</div><hr><div class="row"><span>Toplanan kişisel veri</span><b>YOK</b></div><div class="row"><span>Sunucuya gönderilen veri</span><b>YOK</b></div><div class="row"><span>Hesap / üyelik</span><b>YOK</b></div><div class="row"><span>Reklam / analiz / takip</span><b>YOK</b></div><div class="row"><span>Üçüncü taraflarla paylaşım</span><b>YOK</b></div><div class="row"><span>Yapay zekâ</span><b>Cihaz içinde</b></div><div class="row"><span>Verilerin durduğu yer</span><b>Telefonun ve iCloud&#x27;un</b></div></div>
+  <section id="tr" lang="tr">
+<h1>Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
+<p>Developer Ol · Yürürlük tarihi: 7 Aralık 2026</p>
+<p>Developer Ol, bir App Store geliştiricisinin hayatını anlatan bir simülasyon oyunudur. Senin hakkında hiçbir kişisel veri toplamaz, kendi sunucularına göndermez ve kimseyle paylaşmaz.</p>
+<h2>1. Veri sorumlusu</h2>
+<p>Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu&#x27;nun (KVKK) 10. maddesi kapsamında bilgilendirme amacıyla hazırlanmıştır.<br>Geliştirici: Esra Tahtalı<br>Adres: Mersinli Ahmet Cad. No: 21, Akdeniz / Mersin, Türkiye<br>İletişim: massalverse@gmail.com<br>Geliştiricinin sunucusu yoktur; uygulamaya girdiğin bilgilere erişemez.</p>
+<h2>2. Oyun kaydın nerede durur?</h2>
+<p>Karakterin adı, oyun ilerlemen ve ayarların yalnızca telefonundaki uygulama alanında (widget&#x27;ların da okuyabildiği uygulama grubu klasöründe) saklanır. iCloud açıksa oyun kaydın Apple&#x27;ın iCloud anahtar-değer deposu üzerinden kendi cihazların arasında taşınır. Bu kayıt Apple ile senin aranda kalır; geliştiriciye ulaşmaz. Karakter adı gerçek adın olmak zorunda değildir.</p>
+<h2>3. Apple özellikleri</h2>
+<p>Bu özelliklerde Apple&#x27;ın kendi gizlilik politikası geçerlidir.</p>
+<ul><li>Apple Intelligence (Foundation Models): uygulama adı önerisi, kurgusal kullanıcı yorumları ve oyun içi rüya yorumları cihazının içinde üretilir; metinler geliştiriciye gönderilmez.</li><li>Image Playground: oyun içi ikonlar Apple&#x27;ın sisteminde üretilir ve yalnızca telefonunda saklanır.</li><li>Game Center: liderlik tablosuna yalnızca oyundaki net değerin gönderilir. Game Center hesabını ve görünürlüğünü Apple yönetir.</li><li>Siri, Kestirmeler, widget&#x27;lar, Live Activity ve Denetim Merkezi: oyun bilgilerin telefonunda gösterilir; geliştiriciye ulaşmaz.</li></ul>
+<h2>4. Toplamadığımız şeyler</h2>
+<p>Ad, e-posta, telefon numarası ya da başka bir kimlik bilgisi; konum; rehber, fotoğraf, kamera ya da mikrofon verisi; cihaz kimliği, reklam kimliği ya da IP adresi; kullanım istatistikleri, çökme raporları ya da analiz verisi. Uygulamada reklam, analiz aracı, takip kodu ya da üçüncü taraf yazılım geliştirme kiti (SDK) bulunmaz.</p>
+<h2>5. Verilerini silmek</h2>
+<p>Ayarlar → Tüm verileri sil ile oyun kaydını telefonundan ve iCloud&#x27;daki oyun kaydından kalıcı olarak silebilirsin. Uygulamayı kaldırdığında telefondaki veriler de silinir. Game Center skorlarını Game Center ayarlarından yönetebilirsin.</p>
+<h2>6. KVKK kapsamındaki hakların</h2>
+<p>KVKK&#x27;nın 11. maddesi uyarınca; kişisel verilerinin işlenip işlenmediğini öğrenme, işlenmişse bilgi talep etme, işlenme amacını öğrenme, aktarıldığı kişileri bilme, düzeltilmesini ya da silinmesini isteme, itiraz etme ve zararın giderilmesini talep etme haklarına sahipsin. Developer Ol kişisel veri işlemediği için cevabımız: verilerin işlenmemekte ve kimseye aktarılmamaktadır. Soruların için massalverse@gmail.com adresine yazabilirsin; başvurular en geç 30 gün içinde ücretsiz cevaplanır.</p>
+<h2>7. Yurt dışına aktarım</h2>
+<p>Geliştirici tarafından yurt içine ya da yurt dışına herhangi bir kişisel veri aktarımı yapılmaz.</p>
+<h2>Oyun hakkında</h2>
+<p>Developer Ol bir oyundur. Oyundaki gelir, indirme, yatırım ve satın alma teklifleri kurgusaldır; gerçek para kazandırmaz ve finansal tavsiye değildir. Oyun içindeki rüya yorumları kurgusal kullanıcılar içindir, yalnızca eğlence amaçlıdır ve oyuncu hakkında bir yorum ya da kehanet içermez.</p>
+<h2>8. Çocuklar ve değişiklikler</h2>
+<p>Uygulama, çocuklar dahil hiç kimseden kişisel veri toplamaz. Uygulama ileride veri toplayan bir özellik kazanırsa bu metin önceden güncellenir ve uygulama içinde açıkça bildirilir.</p>
+
+  </section>
+  <section id="en" lang="en">
+<h1>Privacy Policy</h1>
+<p>Developer Ol · Effective date: December 7, 2026</p>
+<p>Developer Ol is a simulation game about the life of an App Store developer. It does not collect personal data about you, does not send anything to our servers and does not share anything with anyone.</p>
+<h2>1. Who we are</h2>
+<p>Developer: Esra Tahtalı<br>Address: Mersinli Ahmet Cad. No: 21, Akdeniz / Mersin, Türkiye<br>Contact: massalverse@gmail.com<br>This notice is also provided under Turkish Personal Data Protection Law No. 6698 (KVKK). The developer has no servers and cannot access what you enter in the app.</p>
+<h2>2. Where your save is stored</h2>
+<p>Your character name, game progress and settings are stored only on your phone (in the app group folder that the widgets can also read). If iCloud is on, your save moves between your own devices through Apple&#x27;s iCloud key-value store. That save stays between you and Apple and never reaches the developer. Your character name doesn&#x27;t have to be your real name.</p>
+<h2>3. Apple features</h2>
+<p>Apple&#x27;s own privacy policy applies to these features.</p>
+<ul><li>Apple Intelligence (Foundation Models): app name ideas, fictional user reviews and in-game dream readings are generated on your device; nothing is sent to the developer.</li><li>Image Playground: in-game icons are generated by Apple&#x27;s system and stored only on your phone.</li><li>Game Center: only your in-game net worth is sent to the leaderboard. Apple manages your Game Center account and visibility.</li><li>Siri, Shortcuts, widgets, Live Activities and Control Center show your game info on your phone; it never reaches the developer.</li></ul>
+<h2>4. What we do not collect</h2>
+<p>Name, email, phone number or any other identifier; location; contacts, photos, camera or microphone data; device ID, advertising ID or IP address; usage statistics, crash reports or analytics. The app has no ads, analytics, tracking code or third-party SDKs.</p>
+<h2>5. Deleting your data</h2>
+<p>Settings → Delete all data permanently removes your save from your phone and from the game save in your iCloud. Deleting the app also removes the data on your phone. You can manage Game Center scores in Game Center settings.</p>
+<h2>6. Your rights</h2>
+<p>Under KVKK Article 11 and similar laws you can ask whether your data is processed, request information, correction or deletion, and object. Developer Ol processes no personal data, so the answer is: your data is not processed or transferred. Write to massalverse@gmail.com with any question; we reply free of charge within 30 days.</p>
+<h2>About the game</h2>
+<p>Developer Ol is a game. In-game revenue, downloads, investments and acquisition offers are fictional; they earn no real money and are not financial advice. In-game dream readings are for fictional users, for entertainment only, and say nothing about the player.</p>
+<h2>7. Children and changes</h2>
+<p>The app collects no personal data from anyone, including children. If the app ever gains a feature that collects data, this policy will be updated first and the change will be announced in the app.</p>
+
+  </section>
+</main>
+</body>
+</html>
